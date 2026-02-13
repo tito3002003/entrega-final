@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Menú - Pizzas clásicas, especiales y veggie | Pizza & Código</title>
+  <meta name="description" content="Mirá el menú completo de Pizza & Código: pizzas clásicas, especiales, veggie y más opciones para compartir.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="httpsfonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Pizza & Código</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="menu.html">Menú</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="promos.html">Promos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <main class="container my-5">
+    <header class="text-center mb-4">
+      <h1 class="seccion-titulo text-center">Nuestro Menú</h1>
+      <p class="text-muted">
+        Elegí tu pizza favorita. Pizzas bien hechas, como el código.
+      </p>
+
+      <div class="d-flex justify-content-center gap-2 my-3 flex-wrap">
+        <span class="badge bg-dark categoria-label">Clásicas</span>
+        <span class="badge bg-warning text-dark categoria-label">Especiales</span>
+        <span class="badge bg-success categoria-label">Veggie</span>
+      </div>
+    </header>
+
+    <!-- GRID DE PIZZAS -->
+    <section class="row g-4 menu-grid">
+
+      <!-- CARD 1 -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-3-quesos.png"
+            class="card-img-top menu-img"
+            alt="Pizza 3 quesos con muzzarella, queso azul y parmesano."
+          >
+
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Veggie</span>
+            <h5 class="card-title">Pizza 3 Quesos</h5>
+            <p class="card-text">
+              Muzzarella, queso azul y parmesano.
+              Ideal para los amantes del queso.
+            </p>
+            <p class="fw-bold mb-0">$ 6.300</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%203%20Quesos"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-anchoas.png"
+            class="card-img-top menu-img"
+            alt="Pizza de anchoas"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Especial</span>
+            <h5 class="card-title mt-2">Pizza de Anchoas</h5>
+            <p class="card-text">
+              Pizza clásica con anchoas, aceitunas y salsa de tomate.
+            </p>
+            <p class="fw-bold mb-0">$ 7.100</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20de%20Anchoas"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 3: Pizza Calabresa -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-calabresa.png"
+            class="card-img-top menu-img"
+            alt="Pizza calabresa"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Clásica</span>
+            <h5 class="card-title">Pizza Calabresa</h5>
+            <p class="card-text">
+              Muzzarella, longaniza calabresa y aceitunas.
+              Un clásico intenso y bien sabroso.
+            </p>
+            <p class="fw-bold mb-0">$ 6.800</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Calabresa"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 4: Pizza Caprese -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-caprece.png"
+            class="card-img-top menu-img"
+            alt="Pizza caprese"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Veggie</span>
+            <h5 class="card-title">Pizza Caprese</h5>
+            <p class="card-text">
+              Muzzarella fresca, tomate natural y albahaca.
+              Una opción liviana y llena de sabor.
+            </p>
+            <p class="fw-bold mb-0">$ 6.400</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Caprese"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 5: Pizza Doble Queso -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-doble-queso.png"
+            class="card-img-top menu-img"
+            alt="Pizza doble queso"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Veggie</span>
+            <h5 class="card-title">Pizza Doble Queso</h5>
+            <p class="card-text">
+              Muzzarella extra y queso cremoso.
+              Simple, intensa y bien quesera.
+            </p>
+            <p class="fw-bold mb-0">$ 5.800</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Doble%20Queso"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 6: Pizza Fugazzeta -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-fugaseta.png"
+            class="card-img-top menu-img"
+            alt="Pizza fugazzeta"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Clásica</span>
+            <h5 class="card-title">Pizza Fugazzeta</h5>
+            <p class="card-text">
+              Abundante muzzarella y cebolla caramelizada.
+              Un clásico bien argentino.
+            </p>
+            <p class="fw-bold mb-0">$ 5.200</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Fugazzeta"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 7: Pizza Jamón y Queso -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-jamon-queso.png"
+            class="card-img-top menu-img"
+            alt="Pizza de jamón y queso"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Clásica</span>
+            <h5 class="card-title">Pizza Jamón y Queso</h5>
+            <p class="card-text">
+              Jamón cocido de primera calidad y muzzarella fundida.
+              Un clásico que nunca falla.
+            </p>
+            <p class="fw-bold mb-0">$ 5.800</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Jam%C3%B3n%20y%20Queso"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 8: Pizza Mozzarella -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-mozzarella.png"
+            class="card-img-top menu-img"
+            alt="Pizza mozzarella"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Clásica</span>
+            <h5 class="card-title">Pizza Mozzarella</h5>
+            <p class="card-text">
+              Muzzarella derretida y salsa de tomate casera.
+              Simple, clásica y siempre deliciosa.
+            </p>
+            <p class="fw-bold mb-0">$ 5.500</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Mozzarella"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 9: Pizza Napolitana -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-napolitana.png"
+            class="card-img-top menu-img"
+            alt="Pizza napolitana"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-dark mb-2">Clásica</span>
+            <h5 class="card-title">Pizza Napolitana</h5>
+            <p class="card-text">
+              Muzzarella, rodajas de tomate fresco y ajo.
+              Un clásico suave y aromático.
+            </p>
+            <p class="fw-bold mb-0">$ 5.000</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Napolitana"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 10: Pizza Panceta y Huevo -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-panceta-huevo.png"
+            class="card-img-top menu-img"
+            alt="Pizza de panceta y huevo"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Especial</span>
+            <h5 class="card-title">Pizza Panceta y Huevo</h5>
+            <p class="card-text">
+              Panceta crocante, huevo y muzzarella.
+              Contundente y bien sabrosa.
+            </p>
+            <p class="fw-bold mb-0">$ 7.500</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Panceta%20y%20Huevo"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 11: Pizza Pepperoni -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-pepperoni.png"
+            class="card-img-top menu-img"
+            alt="Pizza pepperoni"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Especial</span>
+            <h5 class="card-title">Pizza Pepperoni</h5>
+            <p class="card-text">
+              Rodajas de pepperoni picante sobre muzzarella fundida.
+              Intensa y bien sabrosa.
+            </p>
+            <p class="fw-bold mb-0">$ 6.200</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Pepperoni"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- CARD 12: Pizza Roquefort -->
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/pizza-roquefort.png"
+            class="card-img-top menu-img"
+            alt="Pizza roquefort"
+          >
+
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Especial</span>
+            <h5 class="card-title">Pizza Roquefort</h5>
+            <p class="card-text">
+              Muzzarella y queso roquefort de sabor intenso.
+              Ideal para paladares exigentes.
+            </p>
+            <p class="fw-bold mb-0">$ 6.500</p>
+          </div>
+
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20pedir%20la%20Pizza%20Roquefort"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir
+            </a>
+          </div>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-3">
+    <small>© 2026 - Pizza & Código</small>
+  </footer>
+
+  <!-- BOTÓN WHATSAPP -->
+  <a
+    href="https://wa.me/5491166457667?text=Hola!%20Quiero%20hacer%20un%20pedido"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir WhatsApp para hacer un pedido"
+    role="button"
+  >
+    WhatsApp
+  </a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

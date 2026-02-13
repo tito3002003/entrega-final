@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Pizza & Código - Pizzería artesanal y delivery</title>
+  <meta name="description" content="Pizza & Código es una pizzería artesanal con delivery. Pizzas clásicas, especiales y veggie, promos todos los días y atención rápida.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!--aca empieza el  NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Pizza & Código</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pages/menu.html">Menú</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pages/promos.html">Promos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pages/contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!--aca termina el  NAVBAR -->
+<header class="container-fluid p-0">
+    <div
+      id="miCarrusel"
+      class="carousel slide"
+      data-bs-ride="carousel"
+      data-bs-interval="2500"
+      data-bs-pause="false"
+    >
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/slide1.png" class="d-block w-100 carrusel-img" alt="Imagen del carrusel 1, pizza servida en mesa">
+          <div class="carousel-caption d-block">
+            <h1 class="fw-bold">Bienvenidos a Pizza & Código</h1>
+            <p>Pizzas bien hechas, como el código.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/slide2.png" class="d-block w-100 carrusel-img" alt="Imagen del carrusel 2, pizza recién salida del horno">
+          <div class="carousel-caption d-block">
+            <h2 class="fw-bold">Calidad en cada porción</h2>
+            <p>Masa artesanal, ingredientes frescos y sabor real.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/slide3.png" class="d-block w-100 carrusel-img" alt="Imagen del carrusel 3, variedad de pizzas para compartir">
+          <div class="carousel-caption d-block">
+            <h2 class="fw-bold">Conocé nuestro menú</h2>
+            <p>Elegí tu pizza favorita y descubrí nuestras promos.</p>
+            <a href="pages/menu.html" class="btn btn-warning">Conocé Nuestro Menú</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container my-5 section-bg">
+    <h2 class="text-center seccion-titulo mb-4">Promos destacadas</h2>
+    <p class="text-center text-muted mb-4">
+      Pizzas bien hechas, como el código. Aprovechá nuestras promos y combos.
+    </p>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/promo-2x1.png" class="card-img-top" alt="Imagen referencial a promo 2x1 en pizzas">
+          <div class="card-body">
+            <h5 class="card-title">2x1 Martes</h5>
+            <p class="card-text">Elegí tus pizzas favoritas y pagá una sola.</p>
+            <a href="pages/promos.html#promo-2x1" class="btn btn-dark">Ver la promo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/promo-combo-familiar.png" class="card-img-top" alt="Imagen referencial a combo familiar con pizza y bebida">
+          <div class="card-body">
+            <h5 class="card-title">Combo Familiar</h5>
+            <p class="card-text">Pizza grande + bebida. Ideal para compartir.</p>
+            <a href="pages/promos.html#promo-familiar" class="btn btn-dark">Ver menú</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="img/promo-pizza-faina.png" class="card-img-top" alt="Imagen referencial a promo pizza con fainá">
+          <div class="card-body">
+            <h5 class="card-title">Pizza + Fainá</h5>
+            <p class="card-text">La combinación clásica para cerrar perfecto.</p>
+            <a href="pages/promos.html#promo-faina" class="btn btn-dark">Consultar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-3">
+    <small>© 2026 Pizzería "Pizza & Código"</small>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="https://wa.me/5491166457667?text=Hola!%20Quiero%20hacer%20un%20pedido"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir WhatsApp para hacer un pedido"
+    role="button"
+  >
+    WhatsApp
+  </a>
+</body>
+</html>

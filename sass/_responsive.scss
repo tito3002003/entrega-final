@@ -1,0 +1,42 @@
+
+/* Smartphones  (pantallas chicas) */
+@media (max-width: 576px) {
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .seccion-titulo {
+    font-size: 1.7rem;
+  }
+
+  .carousel-caption {
+    padding: 10px;
+    h2 {
+      font-size: 1.4rem;
+    }
+    p {
+      font-size: 0.95rem;
+    }
+  }
+
+  /* Menú cards */
+  .card-img {
+    height: 150px;    /* antes 200px */
+  }
+
+  /* Promos */
+  .promo-img {
+    height: 200px;    /* antes 300px */
+  }
+}
+/* Tablets */
+@media (max-width: 768px) {
+  .card-img {
+    height: 180px;
+  }
+}

@@ -1,0 +1,6 @@
+// Mixin para imágenes recortadas prolijas
+@mixin img-ajustada($alto) {
+  width: 100%;
+  height: $alto;
+  object-fit: cover;
+}

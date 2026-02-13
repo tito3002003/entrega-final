@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Promos y combos - Pizza & Código</title>
+  <meta name="description" content="Aprovechá las promos y combos de Pizza & Código: 2x1, combos con bebida y descuentos especiales.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Pizza & Código</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menú</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="promos.html">Promos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <main class="container my-5">
+
+    <header class="text-center mb-4">
+      <h1 class="seccion-titulo">Promos</h1>
+      <p class="text-muted">
+        Aprovechá nuestras promociones por tiempo limitado.
+      </p>
+    </header>
+
+    <div class="alert alert-success text-center" role="alert">
+      💡 Promos válidas de <strong>lunes a jueves</strong> (hasta agotar stock).
+    </div>
+
+    <!-- GRID PROMOS -->
+    <section class="row g-4 mt-2">
+
+      <!-- PROMO 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-codigo.png"
+            class="card-img-top promo-img"
+            alt="Promo Noche de Código con dos pizzas grandes y gaseosa"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">Promo Noche de Código</h5>
+            <p class="card-text">
+              2 pizzas muzzarella grandes + 1 gaseosa.
+              Para toda la familia.
+            </p>
+            <p class="fw-bold mb-0">$ 12.500</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20la%20Promo%20Noche%20de%20Codigo"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- PROMO 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-pareja.png"
+            class="card-img-top promo-img"
+            alt="Promo pareja con pizza grande y fainá"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">Promo La Pareja de la Noche</h5>
+            <p class="card-text">
+              1 pizza grande + 1 fainá entera.
+              Ideal para dos.
+            </p>
+            <p class="fw-bold mb-0">$ 11.500</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20la%20Promo%20Pareja"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- PROMO 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-veggie.png"
+            class="card-img-top promo-img"
+            alt="Promo veggie con pizza vegetariana y bebida"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">Promo Veggie</h5>
+            <p class="card-text">
+              1 pizza grande vegetariana + bebida fresca.
+              Para vos que te lo merecés.
+            </p>
+            <p class="fw-bold mb-0">$ 8.500</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20la%20Promo%20Veggie"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- PROMO 4: 2x1 -->
+      <div id="promo-2x1" class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-2x1.png"
+            class="card-img-top promo-img"
+            alt="Promo 2x1 en pizzas"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">2x1 en Pizzas</h5>
+            <p class="card-text">
+              Llevate <strong>dos pizzas</strong> al precio de una.
+              Ideal para compartir.
+            </p>
+            <p class="fw-bold mb-0">Desde $ 8.900</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20la%20Promo%202x1%20en%20pizzas"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- PROMO 5: Combo Familiar -->
+      <div id="promo-familiar" class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-combo-familiar.png"
+            class="card-img-top promo-img"
+            alt="Promo combo familiar con pizza, gaseosa y fainá"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">Combo Familiar</h5>
+            <p class="card-text">
+              1 pizza grande + 1 gaseosa + 1 porción de fainá.
+              Para toda la familia.
+            </p>
+            <p class="fw-bold mb-0">$ 10.500</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20el%20Combo%20Familiar"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- PROMO 6: Pizza + Fainá -->
+      <div id="promo-faina" class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 shadow-sm">
+          <img
+            src="../img/promo-pizza-faina.png"
+            class="card-img-top promo-img"
+            alt="Promo pizza con fainá"
+          >
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Promo</span>
+            <h5 class="card-title">Pizza + Fainá</h5>
+            <p class="card-text">
+              Elegí tu pizza y sumá fainá con descuento.
+              El clásico combo argentino.
+            </p>
+            <p class="fw-bold mb-0">$ 7.900</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a
+              href="https://wa.me/5491166457667?text=Hola!%20Quiero%20la%20Promo%20Pizza%20+%20Fain%C3%A1"
+              class="btn btn-dark w-100"
+              target="_blank"
+            >
+              Pedir Promo
+            </a>
+          </div>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-3">
+    <small>© 2026 - Pizza & Código</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- BOTÓN WHATSAPP -->
+  <a
+    href="https://wa.me/5491166457667?text=Hola!%20Quiero%20hacer%20un%20pedido"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir WhatsApp para hacer un pedido"
+    role="button"
+  >
+    WhatsApp
+  </a>
+</body>
+</html>
